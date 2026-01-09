@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cosme 肌に輝きを、人生に自信を</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+    <script src="hunbuger.js"></script>
+    <script src="https://www.youtube.com/iframe_api"></script>
+</head>
+
+<body>
+    <!-- ヘッダー -->
+    <div id="laneige-container" class="laneige-container">
+        <header id="header" class="header has-activated-gnb" ap-type="header">          
+            <div class="header__pad">
+                <a href="index.html" class="header__logo">
+                    <img src="imges/laneige_logo_jp_240118.svg" alt="LANEIGE">
+                </a>
+                <div class="hamburger-menu" id="hamburger-menu">
+                    <span class="line"></span>
+                    <span class="line"></span>
+                    <span class="line"></span>
+                </div>  
+                <div id="gnb" class="gnb">
+                    <div class="gnb__pad">
+                        <ul class="t1-list" id="menu-list">
+                            <li class="t1-item t1-brand t1-item--has-sub">
+                                <a class="t1-a" href="https://www.laneige.com/jp/ja/brand/open-to-wonder/">
+                                    <span class="a-text">ブランド</span>
+                                    <span class="icon" aria-hidden="true"></span>
+                                </a>
+                                <ul class="t2-list">
+                                    <li class="t2-item">
+                                        <a class="t2-a" href="https://www.laneige.com/jp/ja/brand/open-to-wonder/">
+                                            <span class="a-text">ブランドストーリー</span>
+                                        </a>
+                                    </li>
+                                    <li class="t2-item">
+                                        <a class="t2-a"
+                                            href="https://www.laneige.com/jp/ja/brand/brand-character/index.html">
+                                            <span class="a-text">ブランドキャラクター</span>
+                                        </a>
+                                    </li>
+                                    <li class="t2-item">
+                                        <a class="t2-a"
+                                            href="https://www.laneige.com/jp/ja/brand/hug-campaign/index.html">
+                                            <span class="a-text">ハグキャンペーン</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="t1-item t1-brand t1-item--has-sub">
+                                <a class="t1-a" href="https://www.laneige.com/jp/ja/meets-art/sagmeister-and-walsh/">
+                                    <span class="a-text">ミーツアート</span>
+                                    <span class="icon" aria-hidden="true"></span>
+                                </a>
+                                <ul class="t2-list">
+                                    <li class="t2-item">
+                                        <a class="t2-a"
+                                            href="https://www.laneige.com/jp/ja/meets-art/sagmeister-and-walsh/index.html">
+                                            <span class="a-text">Sagmeister &amp; Walsh</span>
+                                        </a>
+                                    </li>
+                                    <li class="t2-item">
+                                        <a class="t2-a" href="https://www.laneige.com/jp/ja/meets-art/novo/index.html">
+                                            <span class="a-text">Novo</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="t1-item t1-skincare t1-item--has-sub">
+                                <a class="t1-a" href="https://www.laneige.com/jp/ja/skincare/index.html">
+                                    <span class="a-text">スキンケア</span>
+                                    <span class="icon" aria-hidden="true"></span>
+                                </a>
+                                <ul class="t2-list t2-list--product">
+                                    <li class="t2-item">
+                                        <a class="t2-a" href="https://www.laneige.com/jp/ja/skincare/index.html">
+                                            <span class="a-text">All</span>
+                                        </a>
+                                    </li>
+                                    <li class="t2-item t2-item--has-sub">
+                                        <p class="t2-h">カテゴリー</p>
+                                        <ul class="t3-list">
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/category/cleansing/index.html">
+                                                    <span class="link__text">All</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/category/skin-refiner/index.html">
+                                                    <span class="link__text">トナー／ミスト</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/category/emulsion/index.html">
+                                                    <span class="link__text">エマルジョン</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/category/essence/index.html">
+                                                    <span class="link__text">セラム／美容液</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/category/gel-cream/index.html">
+                                                    <span class="link__text">クリーム</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/category/facial-mask/index.html">
+                                                    <span class="link__text">マスク／パック</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/category/lip-care/index.html">
+                                                    <span class="link__text">リップケア</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="t2-item t2-item--has-sub">
+                                        <p class="t2-h">お悩み別</p>
+                                        <ul class="t3-list">
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/concerns/index.html">
+                                                    <span class="link__text">All</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/concerns/moisturizing/index.html">
+                                                    <span class="link__text">水分/保湿</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/concerns/moisturizing/index.html">
+                                                    <span class="link__text">水分/保湿</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/concerns/sensitive-soothing/index.html">
+                                                    <span class="link__text">敏感肌/ゆらぎ肌</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="t2-item t2-item--has-sub">
+                                        <p class="t2-h">ライン</p>
+                                        <ul class="t3-list">
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/line/index.html">
+                                                    <span class="link__text">All</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/line/cream-skin/index.html">
+                                                    <span class="link__text">クリームスキン</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/line/sleeping-care/index.html">
+                                                    <span class="link__text">スリーピングケア</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/skincare/line/water-bank-blue-hyaluronic/index.html">
+                                                    <span class="link__text">ウォーターバンク</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <div class="global-banner">
+                                    <a href="https://www.laneige.com/jp/ja/skincare/cica-sleeping-mask.html"
+                                        class="global-banner__link">
+                                        <img src="imges/20221025_final_cica_sleeping_mask_category_banner.jpg"
+                                            class="global-banner__img" alt="">
+                                        <div class="global-banner__cont">
+                                            <b class="global-banner__cap" lang="en">NEW ARRIVAL</b>
+                                            <span class="global-banner__title">シカスリーピングマスク</span>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="t1-item t1-makeup t1-item--has-sub">
+                                <a class="t1-a" href="https://www.laneige.com/jp/ja/makeup/index.html">
+                                    <span class="a-text">メイク</span>
+                                    <span class="icon" aria-hidden="true"></span>
+                                </a>
+                                <ul class="t2-list t2-list--product">
+                                    <li class="t2-item">
+                                        <a class="t2-a" href="https://www.laneige.com/jp/ja/makeup/index.html">
+                                            <span class="a-text">All</span>
+                                        </a>
+                                    </li>
+                                    <li class="t2-item t2-item--has-sub">
+                                        <p class="t2-h">フェイス</p>
+                                        <ul class="t3-list">
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/makeup/face/index.html">
+                                                    <span class="link__text">All</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/makeup/face/cushion/index.html">
+                                                    <span class="link__text">クッションファンデーション</span>
+                                                </a>
+                                            </li>
+                                            <li class="t3-item">
+                                                <a class="t3-a link"
+                                                    href="https://www.laneige.com/jp/ja/makeup/face/primer-base/index.html">
+                                                    <span class="link__text">
+                                                        <span class="split">プライマー/</span>
+                                                        <span class="split">メイクアップベース</span>
+                                                    </span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <div class="global-banner">
+                                    <a href="https://www.laneige.com/jp/ja/makeup/neo-cushion-matte-new.html"
+                                        class="global-banner__link">
+                                        <img src="imges/230428_neo-cushion_gnb_banner_pc.jpg"
+                                            class="global-banner__img">
+                                        <div class="global-banner__cont">
+                                            <b class="global-banner__cap" lang="en">BEST SELLER</b>
+                                            <span class="global-banner__title">ネオクッション マット</span>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- メインセッションの制作 ///////////////////////////////////////// -->
+        <main id="main" class="main">
+            <h1 class="ap2022-sr-only">ラネージュメイン</h1>
+            <section class="laneige laneige--bestseller">
+                <div class="bg bg--bestseller" role="presentation">
+                    <video class="bg__video" data-assets="video" preload="" autoplay="" muted="" loop="" playsinline=""
+                        poster="imges/bestseller-bg.jpg">
+                        <source src="imges/bestseller-bg.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <h2 class="laneige__title sub-h2">best seller</h2>
+                <div class="wrapper">
+                    <ul class="item-list">
+                        <li>
+                            <div class="item">
+                                <a href="https://www.numbuzin.jp/product/3%E7%95%AA-%E3%83%8E%E3%83%BC%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E9%99%B6%E5%99%A8%E8%82%8C%E3%83%88%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0/80/category/24/display/1/"
+                                    class="item__link" ap-click-area="Main" ap-click-name="Click - Best Seller"
+                                    ap-click-data="Water Sleeping Mask_EX">
+                                    <div class="item__img-box" role="presentation">
+                                        <img class="item-img" src="imges/cosme 1.png" data-assets="img"
+                                            alt="ウォーター スリーピング マスク">
+                                        <div class="item-deco">
+                                            <div class="item-deco-pick"><span class="a11y">Pick Me</span></div>
+                                        </div>
+                                    </div>
+                                    <strong class="item__title item__title--main sub-h6">#3<br
+                                            class="bsbr">ノーファンデ陶器肌トーンアップクリーム</strong>
+                                    <p class="item__desc">生まれつきのように自然な陶器肌！
+                                        <br class="bsbr">
+                                        UVケア兼用トーンアップクリーム
+                                        <span>(3番) / ナンバーズイン公式ショップ</span>
+                                    </p>
+                                </a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="item">
+                                <a href="https://www.numbuzin.jp/product/3%E7%95%AA-%E3%81%86%E3%82%8B%E3%83%84%E3%83%A4%E7%99%BA%E9%85%B5%E3%83%88%E3%83%8A%E3%83%BC/27/category/67/display/1/"
+                                    class="item__link" ap-click-area="Main" ap-click-name="Click - Best Seller"
+                                    ap-click-data="Water Bank Blue Hyaluronic Cream Moisturizer">
+                                    <div class="item__img-box" role="presentation">
+                                        <img class="item-img" src="imges/cosme2.png" data-assets="img"
+                                            alt="ウォーターバンクモイスチャークリーム">
+                                        <div class="item-deco">
+                                            <div class="item-deco-pick"><span class="a11y">Pick Me</span></div>
+                                        </div>
+                                    </div>
+                                    <strong class="item__title item__title--main sub-h6">#3<br
+                                            class="bsbr">うるツヤ発酵トナー</strong>
+                                    <p class="item__desc">50種類の発酵成分がツルスベ肌へ導く
+                                        <br class="bsbr">
+                                        エッセンシャル化粧水
+                                        <span>(3番) / ナンバーズイン公式ショップ</span>
+                                    </p>
+                                </a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="item">
+                                <a href="https://www.numbuzin.jp/product/3%E7%95%AA-%E3%81%99%E3%81%B9%E3%81%99%E3%81%B9%E3%82%AD%E3%83%A1%E3%82%B1%E3%82%A2%E3%82%BB%E3%83%A9%E3%83%A0/20/category/68/display/1/"
+                                    class="item__link" ap-click-area="Main" ap-click-name="Click - Best Seller"
+                                    ap-click-data="NEO CUSHION MATTE">
+                                    <div class="item__img-box" role="presentation">
+                                        <img class="item-img" src="imges/cosme 3.png" data-assets="img"
+                                            alt="ネオクッションマット">
+                                        <div class="item-deco">
+                                            <div class="item-deco-pick"><span class="a11y">Pick Me</span></div>
+                                            <div class="item-deco-bubble">
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <strong class="item__title item__title--main sub-h6">#3<br
+                                            class="bsbr">すべすべキメケアセラム</strong>
+                                    <p class="item__desc">ガラクトミセス・ビフィズス菌2つの発酵成分が美肌力を高めツルスベ肌へ導くキメケアエッセンス
+                                        <span>(3番) / ナンバーズイン公式ショップ</span>
+                                    </p>
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="video-container">
+                    <iframe width="1180" height="664" src="https://www.youtube.com/embed/RB6YTYylB-g?si=9cJ8Fy8d4LIKTaeu&rel=0" 
+                    title="YouTube video player" frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+                </div>       
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
+
+<!-- やることリスト -->
