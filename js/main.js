@@ -28,6 +28,12 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 document.addEventListener("DOMContentLoaded", function () {
+    // 外部リンク遷移時にリファラを送らずWAFブロックを回避
+    const externalLinks = document.querySelectorAll('a[href^="http"]');
+    externalLinks.forEach((link) => link.setAttribute("referrerpolicy", "no-referrer"));
+});
+
+document.addEventListener("DOMContentLoaded", function () {
     const imgBoxes = document.querySelectorAll(".item__img-box");
 
     imgBoxes.forEach((imgBox) => {
